@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-foreground antialiased;
+}
+
+/* Long-form analyst memos rendered from Markdown */
+.prose-memo h1 { @apply text-h3 font-semibold mt-4 mb-2; }
+.prose-memo h2 { @apply text-h4 font-semibold mt-4 mb-2; }
+.prose-memo h3 { @apply text-body-lg font-semibold mt-3 mb-1; }
+.prose-memo p { @apply text-body leading-relaxed mb-3; }
+.prose-memo ul { @apply list-disc pl-5 mb-3 space-y-1; }
+.prose-memo ol { @apply list-decimal pl-5 mb-3 space-y-1; }
+.prose-memo strong { @apply font-semibold; }
+.prose-memo a { @apply text-primary-600 underline-offset-4 hover:underline; }
+.prose-memo blockquote { @apply border-l-4 border-border pl-4 italic text-foreground-muted; }
+.prose-memo table { @apply w-full text-body-sm mb-3; }
+.prose-memo th, .prose-memo td { @apply border-b border-border px-2 py-1 text-left; }
